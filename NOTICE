@@ -1,0 +1,45 @@
+TemisGuard 迁移工作区（TemisGuard-migration）
+============================================
+
+本仓库包含多个来源的代码，各自保留原许可证，本仓库不对任何上游代码
+主张所有权。本说明同时保留历史迁移来源与当前 ICT 工作树的来源记录。
+
+1. assurance_ledger 历史迁移子集
+   （src/assurance_ledger/** 中的迁移模块、部分 tests/ 与
+     fixtures/a_100/packages/package-001.json、scripts/b_v27_demo.py）
+
+   来源：openjiuwen / ASUKAAAAA1204/2026OPENJIUWEN
+         main @ 98f06e3e3ac447ad3bfd5959426d6720ad4dac6c
+   许可：Apache License 2.0（全文见根目录 LICENSE，逐字复制自上游）
+   版权：openJiuwen Team（按上游文件头部声明）
+
+2. temisguard 命名空间（src/temisguard/**）与 tests/test_fusion.py
+
+   来源：dingdingdinglei / Asmoday
+         main @ 27640fb0dd8509cdac373182603076ff9cc39e9d
+   许可：MIT License（全文见 licenses/Asmoday-MIT.txt，逐字复制自上游）
+   版权：Copyright (c) 2026 yisuihean
+   说明：这是目标仓库原有的离线安全/检索模块；本次迁移保留原状，
+         不接入 ICT 主链路。
+
+3. 当前 ICT 工作树（src/assurance_ledger 的 ict/api/mcp_server/auth/
+   contracts/gate/policy/runs/replay/readings/marks/evaluation 等模块、
+   engine 的 ARS 子集、ledger/rail 扩展、scripts/ict_*、ui/、deploy/ict/、
+   docs/ict/ 与相应测试）
+
+   来源：ASUKAAAAA1204/2026OPENJIUWEN
+         分支 feat/ict-agentarts，基线 6feeeec
+         另含该分支上尚未提交的本地工作树改动（未完整入库）
+   许可：Apache License 2.0（全文见根目录 LICENSE）
+   说明：当前 ICT 能力与验证状态以 README、docs/ict/ 为准；
+         未提交工作树不构成已发布版本。
+
+4. 本仓库自有的脚手架与新增/适配文件（pyproject.toml、README.md、NOTICE、
+   .gitignore、MANIFEST.in、Makefile、requirements.txt、docs/migration.md、
+   docs/ict/仓库迁移与清理记录.md、scripts/verify_migration.py、
+   examples/offline_demo.py、.github/workflows/tests.yml 与 ui.yml、
+   新增测试及 __init__.py 适配）跟随其所属模块的许可条款；改动均在上游
+   许可允许的范围内进行，并保留上游版权与许可声明。
+
+混合许可说明：同一发行物中同时包含 Apache-2.0 与 MIT 许可的组件；
+两类许可兼容，且本仓库未对上游代码主张任何所有权。

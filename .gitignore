@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pdf
+*.sqlite*
+*.key
+*.pem
+.env*
+outputs/
