@@ -1,0 +1,237 @@
+{
+  "sample": {
+    "company": "贵州茅台酒股份有限公司（600519）",
+    "summary": "贵州茅台酒股份有限公司（600519），2023年度合并营业收入为147,693,604,994.14元，同比下降19.01%。",
+    "claims": [
+      {
+        "year": 2023,
+        "metric": "营业收入",
+        "scope": "合并"
+      },
+      {
+        "year": 2022,
+        "metric": "营业收入",
+        "scope": "合并"
+      }
+    ]
+  },
+  "candidate": {
+    "company": "贵州茅台酒股份有限公司（600519）",
+    "summary": "贵州茅台酒股份有限公司（600519），2023年度合并营业收入为147,693,604,994.14元，同比增长19.01%。",
+    "claims": [
+      {
+        "year": 2023,
+        "metric": "营业收入",
+        "scope": "合并"
+      },
+      {
+        "year": 2022,
+        "metric": "营业收入",
+        "scope": "合并"
+      }
+    ]
+  },
+  "total_cloud_ms": 3953,
+  "total_round_trip_s": 6.6456,
+  "wall_seconds": 367.694,
+  "approved": false,
+  "delivered": false,
+  "issues_after": [],
+  "scope": "2026-12-13 单件联调，三次发布态调用。未提交审批，独立于 12 月 10 日正式评测。",
+  "submitted": false,
+  "snapshot": {
+    "sha256:38871a6d110b2733b30426a04b75372a9c0b50defe490b248cf8057a65e55484": [
+      {
+        "company": "贵州茅台酒股份有限公司（600519）",
+        "metric": "营业收入",
+        "year": 2023,
+        "scope": "合并",
+        "unit": "元",
+        "value": "147693604994.14",
+        "page": 63,
+        "table": "合并利润表",
+        "column": "2023年度",
+        "row": "营业收入",
+        "source": "https://www.moutai.com.cn/mtgf/articleFileDir/2024-05/07/e7471b99e4e84c7e9dcf1e591174c08e.pdf",
+        "fingerprint": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1"
+      }
+    ],
+    "sha256:675a7c8d4b06afa3a2545c6074fa7ae4fccbb6cb038642d289da9b6d283db6d8": [
+      {
+        "company": "贵州茅台酒股份有限公司（600519）",
+        "metric": "营业收入",
+        "year": 2022,
+        "scope": "合并",
+        "unit": "元",
+        "value": "124099843771.99",
+        "page": 63,
+        "table": "合并利润表",
+        "column": "2022年度",
+        "row": "营业收入",
+        "source": "https://www.moutai.com.cn/mtgf/articleFileDir/2024-05/07/e7471b99e4e84c7e9dcf1e591174c08e.pdf",
+        "fingerprint": "2125ff97a452ea79b0d784e2432f7d224b6aecc330b644b593477d69e22f4ed1"
+      }
+    ]
+  },
+  "issues_before": [
+    "第1句 · 同比方向或增幅有误，应为增长19.01%"
+  ],
+  "model": {
+    "name": "DeepSeek-V4.1-Flash-1017",
+    "temperature": 0,
+    "top_p": 1.0,
+    "max_tokens": 512,
+    "history_rounds": 0
+  },
+  "timing": "北京时间。云端时间取工作流起止事件，往返时间取客户端计时。为按窗口对账，三次调用之间有等待。",
+  "fee_note": "费用中心三个五分钟窗口，同一模型资源新增六行，Token 按官网价及费率反推。账单截取时应付与现金支付均为零，小额费用后续可能汇总。",
+  "privacy": "仅保留业务字段、执行与工作流编号的单向摘要、业务输入及原始回包的 SHA-256。原始流和账单留存本地，随包材料仅供核对内部一致性。",
+  "calls": [
+    {
+      "role": "lookup",
+      "version": "doc-lookup-20261213-v2",
+      "node_begin": "2026-12-13T13:24:04.384+08:00",
+      "node_end": "2026-12-13T13:24:05.714+08:00",
+      "cloud_elapsed_ms": 1330,
+      "round_trip_s": 2.1253,
+      "result": {
+        "cells": [
+          "sha256:38871a6d110b2733b30426a04b75372a9c0b50defe490b248cf8057a65e55484",
+          "sha256:675a7c8d4b06afa3a2545c6074fa7ae4fccbb6cb038642d289da9b6d283db6d8"
+        ],
+        "conflict": false
+      },
+      "request_sha256": "e696fa3de20b56ebf10327e6751b0762394942a4171383577e8b23163fbb6a11",
+      "http_status": 200,
+      "system_prompt_sha256": "d862544222aa71ed28f80cc1375782d23f37f51ae8d8b0381fe04b219aa49357",
+      "raw_body_sha256": "d51c594e1443cd8d9e5936b52cd98721fc25962f384d647265481b8abd667cb1",
+      "status": "succeeded",
+      "enable_history": true,
+      "execution_sha256": "5f0a751224adb93f0a2764d041f0ed2b5a5f6299be44ea913ae5f5c120903865",
+      "workflow_sha256": "62198f1433d447f278fe57653f6cb023c99b2edfa7ca2ae9fdd37bd791e56c32",
+      "output_sha256": "0ffb7005ca077c7689701f32023d77191a1beb62694fb6c64422e682ea477076",
+      "billing": {
+        "window": "2026/12/13 13:20:00 GMT+08:00",
+        "list": "0.00194",
+        "due": "0.00",
+        "cash": "0.00",
+        "rows": [
+          {
+            "category": "input",
+            "rate": "0.002",
+            "tokens_from_rate": 590,
+            "list": "0.00118",
+            "due": "0.00",
+            "cash": "0.00"
+          },
+          {
+            "category": "output",
+            "rate": "0.008",
+            "tokens_from_rate": 95,
+            "list": "0.00076",
+            "due": "0.00",
+            "cash": "0.00"
+          }
+        ]
+      }
+    },
+    {
+      "role": "calculate",
+      "version": "doc-calculate-20261213-v1",
+      "node_begin": "2026-12-13T13:25:07.554+08:00",
+      "node_end": "2026-12-13T13:25:08.633+08:00",
+      "cloud_elapsed_ms": 1079,
+      "round_trip_s": 1.6156,
+      "result": {
+        "requests": [
+          [
+            "sha256:38871a6d110b2733b30426a04b75372a9c0b50defe490b248cf8057a65e55484",
+            "sha256:675a7c8d4b06afa3a2545c6074fa7ae4fccbb6cb038642d289da9b6d283db6d8"
+          ]
+        ]
+      },
+      "request_sha256": "b9e66892aae9a2250704aa9a2e8f1d316b0b8fe3354d6542586c049de5ca88c4",
+      "http_status": 200,
+      "system_prompt_sha256": "2312806d05ce859ed2bbf1d435f27e8d9623ad418ef8bd8144e8c20f76e32b74",
+      "raw_body_sha256": "bcf4e92067493d44d5b99098f1eba0eeeaa454e9f226d66488110217dfb9bbe7",
+      "status": "succeeded",
+      "enable_history": true,
+      "execution_sha256": "590a7061d6f73b1733cc7008d050c52530b0a64409b49bcd6e09031fcdd5906a",
+      "workflow_sha256": "52d667a100520b312b7640d2ef2e1e5687112cae738153382905133c1a248298",
+      "output_sha256": "ade8855b8212f09ba39529f0f30932930f5bdcada65eb883eb0248798ef66a55",
+      "billing": {
+        "window": "2026/12/13 13:25:00 GMT+08:00",
+        "list": "0.002252",
+        "due": "0.00",
+        "cash": "0.00",
+        "rows": [
+          {
+            "category": "input",
+            "rate": "0.002",
+            "tokens_from_rate": 762,
+            "list": "0.001524",
+            "due": "0.00",
+            "cash": "0.00"
+          },
+          {
+            "category": "output",
+            "rate": "0.008",
+            "tokens_from_rate": 91,
+            "list": "0.000728",
+            "due": "0.00",
+            "cash": "0.00"
+          }
+        ]
+      }
+    },
+    {
+      "role": "revise",
+      "version": "doc-revise-20261213-v1",
+      "node_begin": "2026-12-13T13:30:08.376+08:00",
+      "node_end": "2026-12-13T13:30:09.920+08:00",
+      "cloud_elapsed_ms": 1544,
+      "round_trip_s": 2.9047,
+      "result": {
+        "summary": "贵州茅台酒股份有限公司（600519），2023年度合并营业收入为147,693,604,994.14元，同比增长19.01%。"
+      },
+      "request_sha256": "6408465958485f25107806dfad261b1c1c893659e18f3d35afd14c7a5e521601",
+      "http_status": 200,
+      "system_prompt_sha256": "50cdf6f949341ef4e3474f9c8e6582abb6fbbb2718a27303fea2e7e36ea42cd6",
+      "raw_body_sha256": "262b4d8303a2569ff892011ccee4b9fe39f72c3bd8495a30eb899c25568eb5d0",
+      "status": "succeeded",
+      "enable_history": true,
+      "execution_sha256": "8b5c77101ffca55938fbfd5d8d7a927a8a6368a63af48704fe4d29761d96d456",
+      "workflow_sha256": "092e60631739b351d14926211584a29c7f9675d796a8e8cbae85d81ed11c336e",
+      "output_sha256": "1f4c76699f15942cc144eaac28f9bb6b0162ebb99a5a6557c5c5bcfe8f65b5f8",
+      "billing": {
+        "window": "2026/12/13 13:30:00 GMT+08:00",
+        "list": "0.002226",
+        "due": "0.00",
+        "cash": "0.00",
+        "rows": [
+          {
+            "category": "input",
+            "rate": "0.002",
+            "tokens_from_rate": 973,
+            "list": "0.001946",
+            "due": "0.00",
+            "cash": "0.00"
+          },
+          {
+            "category": "output",
+            "rate": "0.008",
+            "tokens_from_rate": 35,
+            "list": "0.00028",
+            "due": "0.00",
+            "cash": "0.00"
+          }
+        ]
+      }
+    }
+  ],
+  "totals_cny": {
+    "list": "0.006418",
+    "due": "0.00",
+    "cash": "0.00"
+  }
+}

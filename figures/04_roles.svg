@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 470" width="1080" height="470" role="img" aria-labelledby="t d">
+<title id="t">三角色云端联调与本地复核</title><desc id="d">从冻结的两期数据出发，三个 AgentArts 工作流分别核对原表键、提供复算顺序、修订方向。每步返回本地核查。未进入独立审批。</desc>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#326879"/></marker></defs>
+<rect x="1" y="1" width="1078" height="468" rx="18" fill="#f4f8fa" stroke="#cbdbe1"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#153449">
+<text x="32" y="43" font-size="24" font-weight="bold">贵州茅台  /  2023 年合并营业收入</text>
+<text x="1046" y="42" font-size="18" text-anchor="end" fill="#476577">2026.12.13　单件联调　·　3 次调用</text>
+<rect x="30" y="65" width="1020" height="48" rx="7" fill="#173b52"/>
+<text x="52" y="96" fill="white" font-size="19">本地输入　年报第 63 页　·　两期营业收入快照</text>
+<text x="1025" y="96" fill="#ffdbac" font-size="19" text-anchor="end">测试稿　同比下降 19.01%</text>
+<g transform="translate(30 136)">
+<rect width="312" height="103" rx="9" fill="#007567"/>
+<text x="18" y="27" font-size="16" fill="#d3ffef">AgentArts  /  01</text>
+<text x="294" y="28" text-anchor="end" font-size="17" fill="white">1.330 s</text>
+<text x="18" y="57" font-size="23" font-weight="bold" fill="white">查表 v2</text>
+<text x="18" y="85" font-size="18" fill="white">返回两个原表键及冲突标记</text>
+<path d="M156 104v24" stroke="#326879" stroke-width="2.4" marker-end="url(#a)"/>
+<rect y="135" width="312" height="89" rx="9" fill="white" stroke="#b4cdd5"/>
+<text x="16" y="169" font-size="18" font-weight="bold">本地　核对证据覆盖范围</text>
+<text x="16" y="201" font-size="19" fill="#19685f">缺证或冲突则停止</text></g>
+<path d="M342 315h20V186h18" fill="none" stroke="#326879" stroke-width="2.4" marker-end="url(#a)"/>
+<g transform="translate(384 136)">
+<rect width="312" height="103" rx="9" fill="#007567"/>
+<text x="18" y="27" font-size="16" fill="#d3ffef">AgentArts  /  02</text>
+<text x="294" y="28" text-anchor="end" font-size="17" fill="white">1.079 s</text>
+<text x="18" y="57" font-size="23" font-weight="bold" fill="white">复算 v1</text>
+<text x="18" y="85" font-size="18" fill="white">返回本期和上期的键对</text>
+<path d="M156 104v24" stroke="#326879" stroke-width="2.4" marker-end="url(#a)"/>
+<rect y="135" width="312" height="89" rx="9" fill="white" stroke="#b4cdd5"/>
+<text x="16" y="169" font-size="18" font-weight="bold">本地　核对期间并精确复算</text>
+<text x="16" y="201" font-size="19" fill="#19685f">增长 19.01%</text></g>
+<path d="M696 315h20V186h18" fill="none" stroke="#326879" stroke-width="2.4" marker-end="url(#a)"/>
+<g transform="translate(738 136)">
+<rect width="312" height="103" rx="9" fill="#007567"/>
+<text x="18" y="27" font-size="16" fill="#d3ffef">AgentArts  /  03</text>
+<text x="294" y="28" text-anchor="end" font-size="17" fill="white">1.544 s</text>
+<text x="18" y="57" font-size="23" font-weight="bold" fill="white">修订 v1</text>
+<text x="18" y="85" font-size="18" fill="white">返回修改方向后的候选稿</text>
+<path d="M156 104v24" stroke="#326879" stroke-width="2.4" marker-end="url(#a)"/>
+<rect y="135" width="312" height="89" rx="9" fill="white" stroke="#b4cdd5"/>
+<text x="16" y="169" font-size="18" font-weight="bold">本地　重核金额、范围和方向</text>
+<text x="16" y="201" font-size="19" fill="#19685f">未检出剩余问题</text></g>
+<rect x="30" y="384" width="1020" height="60" rx="8" fill="#d9eee9"/>
+<text x="50" y="422" font-size="22" font-weight="bold" fill="#085d52">候选稿　同比增长 19.01%</text>
+<text x="1028" y="421" text-anchor="end" font-size="19" fill="#18525a">本次到此结束　·　未提交审批　·　未投递</text></g></svg>
